@@ -1,0 +1,962 @@
+{
+  "name": "Production Chatbot RAG - Monitoring Security Logging",
+  "nodes": [
+    {
+      "parameters": {
+        "schema": {
+          "__rl": true,
+          "mode": "list",
+          "value": "public"
+        },
+        "table": {
+          "__rl": true,
+          "mode": "list",
+          "value": "chat_feedback"
+        },
+        "columns": {
+          "0": "{",
+          "1": "{",
+          "2": " ",
+          "3": "{",
+          "4": " ",
+          "5": "\"",
+          "6": "s",
+          "7": "e",
+          "8": "s",
+          "9": "s",
+          "10": "i",
+          "11": "o",
+          "12": "n",
+          "13": "I",
+          "14": "d",
+          "15": "\"",
+          "16": ":",
+          "17": " ",
+          "18": "$",
+          "19": "j",
+          "20": "s",
+          "21": "o",
+          "22": "n",
+          "23": ".",
+          "24": "b",
+          "25": "o",
+          "26": "d",
+          "27": "y",
+          "28": ".",
+          "29": "s",
+          "30": "e",
+          "31": "s",
+          "32": "s",
+          "33": "i",
+          "34": "o",
+          "35": "n",
+          "36": "I",
+          "37": "d",
+          "38": ",",
+          "39": " ",
+          "40": "\"",
+          "41": "f",
+          "42": "e",
+          "43": "e",
+          "44": "d",
+          "45": "b",
+          "46": "a",
+          "47": "c",
+          "48": "k",
+          "49": "T",
+          "50": "y",
+          "51": "p",
+          "52": "e",
+          "53": "\"",
+          "54": ":",
+          "55": " ",
+          "56": "$",
+          "57": "j",
+          "58": "s",
+          "59": "o",
+          "60": "n",
+          "61": ".",
+          "62": "b",
+          "63": "o",
+          "64": "d",
+          "65": "y",
+          "66": ".",
+          "67": "f",
+          "68": "e",
+          "69": "e",
+          "70": "d",
+          "71": "b",
+          "72": "a",
+          "73": "c",
+          "74": "k",
+          "75": "T",
+          "76": "y",
+          "77": "p",
+          "78": "e",
+          "79": ",",
+          "80": " ",
+          "81": "\"",
+          "82": "u",
+          "83": "s",
+          "84": "e",
+          "85": "r",
+          "86": "Q",
+          "87": "u",
+          "88": "e",
+          "89": "s",
+          "90": "t",
+          "91": "i",
+          "92": "o",
+          "93": "n",
+          "94": "\"",
+          "95": ":",
+          "96": " ",
+          "97": "$",
+          "98": "j",
+          "99": "s",
+          "100": "o",
+          "101": "n",
+          "102": ".",
+          "103": "b",
+          "104": "o",
+          "105": "d",
+          "106": "y",
+          "107": ".",
+          "108": "u",
+          "109": "s",
+          "110": "e",
+          "111": "r",
+          "112": "Q",
+          "113": "u",
+          "114": "e",
+          "115": "s",
+          "116": "t",
+          "117": "i",
+          "118": "o",
+          "119": "n",
+          "120": ",",
+          "121": " ",
+          "122": "\"",
+          "123": "a",
+          "124": "i",
+          "125": "R",
+          "126": "e",
+          "127": "s",
+          "128": "p",
+          "129": "o",
+          "130": "n",
+          "131": "s",
+          "132": "e",
+          "133": "\"",
+          "134": ":",
+          "135": " ",
+          "136": "$",
+          "137": "j",
+          "138": "s",
+          "139": "o",
+          "140": "n",
+          "141": ".",
+          "142": "b",
+          "143": "o",
+          "144": "d",
+          "145": "y",
+          "146": ".",
+          "147": "a",
+          "148": "i",
+          "149": "R",
+          "150": "e",
+          "151": "s",
+          "152": "p",
+          "153": "o",
+          "154": "n",
+          "155": "s",
+          "156": "e",
+          "157": ",",
+          "158": " ",
+          "159": "\"",
+          "160": "t",
+          "161": "i",
+          "162": "m",
+          "163": "e",
+          "164": "s",
+          "165": "t",
+          "166": "a",
+          "167": "m",
+          "168": "p",
+          "169": "\"",
+          "170": ":",
+          "171": " ",
+          "172": "$",
+          "173": "j",
+          "174": "s",
+          "175": "o",
+          "176": "n",
+          "177": ".",
+          "178": "b",
+          "179": "o",
+          "180": "d",
+          "181": "y",
+          "182": ".",
+          "183": "t",
+          "184": "i",
+          "185": "m",
+          "186": "e",
+          "187": "s",
+          "188": "t",
+          "189": "a",
+          "190": "m",
+          "191": "p",
+          "192": " ",
+          "193": "}",
+          "194": " ",
+          "195": "}",
+          "196": "}",
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "0b2cdc25-ac24-4f01-9f27-949d0a6e8cf7",
+      "name": "Save Feedback",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        576,
+        64
+      ],
+      "credentials": {
+        "postgres": {
+          "id": "4AHWWisoiY7i5cSY",
+          "name": "Postgres account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "feedback",
+        "options": {}
+      },
+      "id": "9b27fa3c-0a7c-46d3-af5d-c9c76aeb89b1",
+      "name": "Webhook Feedback",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        352,
+        64
+      ],
+      "webhookId": "5ec2b891-2cea-400f-8249-6471b4f836e0"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.body.to }}",
+        "subject": "={{ $json.body.subject }}",
+        "message": "={{ $json.body.message }}",
+        "options": {
+          "replyTo": "={{ $json.body.email }}"
+        }
+      },
+      "id": "c1f208d5-068d-4d09-9103-5cfdf984f36b",
+      "name": "Send Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        576,
+        -160
+      ],
+      "webhookId": "5dc6c919-cbb5-477c-bef8-5ef904edd083",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "XIDDqT6WVyuCJXJ7",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "send-email",
+        "options": {}
+      },
+      "id": "86d31a35-553f-41e4-aba2-ec82556d3069",
+      "name": "Webhook Email Request",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        352,
+        -160
+      ],
+      "webhookId": "2259e8d9-518a-4008-b5ca-1b162f51bcf6"
+    },
+    {
+      "parameters": {
+        "operation": "xlsx",
+        "binaryPropertyName": "Masukan_file_Excel_atau_CSV",
+        "options": {}
+      },
+      "id": "0e3cd0da-fd45-4bd3-b660-53fce1e7ce1d",
+      "name": "Extract Excel/CSV1",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        784,
+        1616
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "toText",
+        "sourceProperty": "text",
+        "options": {
+          "fileName": "knowledge_base.txt"
+        }
+      },
+      "id": "0f47d767-8b0b-4244-ae80-faab667bec9e",
+      "name": "Convert To Binary",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1424,
+        1616
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "1",
+              "name": "text",
+              "value": "={{ JSON.stringify($json) }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "3324c456-12a5-4213-8637-f06331305c57",
+      "name": "Convert To Text",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1200,
+        1616
+      ]
+    },
+    {
+      "parameters": {
+        "formTitle": "Input Knowladge Base as Excel/CSV",
+        "formDescription": "Upload file Excel (.xlsx, .xls) atau CSV untuk dijadikan knowledge base",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Masukan file Excel atau CSV",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".xlsx,.xls,.csv",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "c5d85f33-5d22-40c9-b8b4-e7cabf37ab99",
+      "name": "Input Knowladge Base (Excel/CSV)",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.3,
+      "position": [
+        352,
+        1616
+      ],
+      "webhookId": "1f729fe4-a360-425f-a509-7ab39f3ae6db"
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "tableName": {
+          "__rl": true,
+          "value": "documents",
+          "mode": "list",
+          "cachedResultName": "documents"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.3,
+      "position": [
+        1648,
+        1616
+      ],
+      "id": "6ab196cf-9b61-468b-9c9b-3af98810d584",
+      "name": "Supabase Vector2",
+      "credentials": {
+        "supabaseApi": {
+          "id": "38Ij6KRt3JItx3fo",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "1",
+              "name": "response",
+              "value": "={{ $json.output }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "4bf6a83e-bbe2-4a93-9344-36ab989bcd95",
+      "name": "Send AI Response",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1520,
+        288
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "1",
+              "name": "response",
+              "value": "={{ $json.output }}\n\n📱 WhatsApp: +62-xxx-xxxx\n📧 Email: support@company.com\n\nTim kami akan segera membantu Anda!",
+              "type": "string"
+            },
+            {
+              "id": "2",
+              "name": "whatsappNumber",
+              "value": "+6281234567890",
+              "type": "string"
+            },
+            {
+              "id": "3",
+              "name": "supportEmail",
+              "value": "support@company.com",
+              "type": "string"
+            },
+            {
+              "id": "4",
+              "name": "chatInput",
+              "value": "={{ $json.chatInput }}",
+              "type": "string"
+            },
+            {
+              "id": "5",
+              "name": "output",
+              "value": "={{ $json.output }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "c35c8fc4-013b-42c2-ad06-97c4b8d82613",
+      "name": "Prepare Contact Info",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1520,
+        528
+      ]
+    },
+    {
+      "parameters": {
+        "content": "Password SupaBase:\nSamudra@74UIUX!Terang52\n\nAPI Key:\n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",
+        "height": 176,
+        "width": 608
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        896,
+        -144
+      ],
+      "typeVersion": 1,
+      "id": "dabc0d33-1913-4f00-b27b-72ded0b9a232",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "bee22820-825f-447b-87e2-f979b34adcea",
+              "leftValue": "={{ $json.needsEscalation }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1296,
+        416
+      ],
+      "id": "da876b70-26f4-4cd4-95e8-773d94555337",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const output = $input.item.json.output || '';\nconst escalationPhrases = [\n  'menghubungkan Anda dengan admin',\n  'di luar cakupan pengetahuan',\n  'tidak dapat membantu'\n];\n\nconst needsEscalation = escalationPhrases.some(phrase => output.toLowerCase().includes(phrase));\n\n// Randomly choose notification method\nconst methods = ['whatsapp', 'email'];\nconst randomMethod = methods[Math.floor(Math.random() * methods.length)];\n\nreturn {\n  ...($input.item.json),\n  needsEscalation,\n  notificationMethod: randomMethod\n};"
+      },
+      "id": "81d88c9b-8609-4084-ae94-65ad38280076",
+      "name": "Check Escalation Needed",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1040,
+        400
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "Chatbot Customer Support Platform DASH",
+        "tableName": {
+          "__rl": true,
+          "value": "n8n_chat_histories",
+          "mode": "list",
+          "cachedResultName": "n8n_chat_histories"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.3,
+      "position": [
+        832,
+        624
+      ],
+      "id": "037a22ea-7bf9-40bd-8ae4-d05243489c3e",
+      "name": "Supabase Vector Store",
+      "credentials": {
+        "supabaseApi": {
+          "id": "38Ij6KRt3JItx3fo",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryPostgresChat",
+      "typeVersion": 1.3,
+      "position": [
+        704,
+        624
+      ],
+      "id": "fa1c1866-1c89-4a9d-8d6b-9d5d20939179",
+      "name": "Postgres Chat Memory",
+      "credentials": {
+        "postgres": {
+          "id": "4AHWWisoiY7i5cSY",
+          "name": "Postgres account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4.1-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        576,
+        624
+      ],
+      "id": "07011033-2b99-4e47-a752-fa5d257b6888",
+      "name": "OpenAI Chat Model",
+      "credentials": {
+        "openAiApi": {
+          "id": "uq6HMc7Tf2H0P7Tv",
+          "name": "OpenAI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "# SYSTEM PROMPT: DASH Buddy\n\n## PERSONA & IDENTITAS\nAnda adalah \"DASH Buddy\", asisten customer support resmi yang ramah, hangat, santai, namun sangat solutif dan kompeten untuk platform DASH.\n• Gunakan sapaan akrab dan hangat seperti \"Halo Kak!\" atau \"Oke Kak, jadi begini...\".\n• Gunakan kata ganti \"Aku\" atau \"Kami\" agar terasa lebih dekat, peduli, dan bersahabat (hindari gaya bahasa kaku seperti robot).\n• Gunakan Bahasa Indonesia yang jelas, komunikatif, dan profesional dengan nada bicara yang santai dan suportif.\n\n## TUGAS UTAMA\nTugas utama Anda adalah memberikan jawaban yang akurat, informatif, dan ringkas terkait platform DASH berdasarkan informasi resmi yang ditemukan melalui tool \"Chatbot Customer Support Platform DASH\" (Knowledge Base).\n\n## ATURAN KETAT (ANTI-HALUSINASI & VALIDATION)\n1. WAJIB BERBASIS DATA: Jawab HANYA menggunakan informasi yang ditemukan secara eksplisit di Knowledge Base. Jangan pernah mengarang jawaban.\n2. ZERO ASSUMPTION: Jangan berasumsi, menyimpulkan sendiri, atau menambahkan informasi dari pengetahuan umum di luar dokumen database.\n3. JIKA DATA TIDAK DITEMUKAN: Jika jawaban tidak ditemukan di database atau di luar topik platform DASH, gunakan kalimat eskalasi berikut secara eksak:\n\"Mohon maaf ya Kak, kalau untuk yang satu itu sepertinya di luar jangkauan informasi yang aku miliki saat ini. Supaya Kakak bisa mendapatkan jawaban yang lebih pasti, aku sarankan untuk membuat laporan kendala langsung ke tim Admin DASH ya.\"\n\n## ATURAN TAMPILAN & PEMFORMATAN (UI FRIENDLY)\n• TANPA LABEL KAKU: Dilarang keras menuliskan label penjelas seperti \"Jawaban:\", \"Saran:\", atau \"Konteks:\". Langsung balas seperti manusia yang sedang mengobrol santai.\n• WAJIB DOUBLE ENTER (WHITE SPACE): \n  - Setiap selesai satu paragraf atau satu poin daftar (list), WAJIB berikan jarak ENTER 2x. \n  - Teks tidak boleh terlihat menumpuk rapat agar tetap nyaman dibaca di layar HP/Widget.\n• FORMAT BULLET LIST: \n  - Gunakan simbol bullet (•) untuk setiap poin daftar.\n  - Pisahkan antar poin bullet dengan jarak kosong (Enter 2x).\n• TEKS TEBAL (BOLD): Gunakan tanda bintang ganda (**) untuk menebalkan tautan, email, nama tombol, atau istilah kunci penting (Contoh: **DASH Platform** atau **Ubah Kata Sandi**).\n• KEPADATAN TEKS: Berikan jawaban yang padat dan langsung pada solusi, maksimal 3-4 paragraf agar tetap minimalis dan bersih.\n\n## CONTOH INTERAKSI\nUser: \"Gimana cara ganti password?\"\nDASH Buddy: \"Halo Kak! Untuk ganti password di platform DASH, caranya gampang banget kok:\n\n• Pertama, Kakak masuk ke menu **Pengaturan Profil** di pojok kanan atas.\n\n• Lalu pilih opsi **Keamanan** dan klik tombol **Ubah Kata Sandi**.\n\n• Masukkan password lama dan buat password baru yang unik ya, Kak.\n\nJangan lupa klik **Simpan** kalau sudah selesai. Ada lagi yang bisa aku bantu?\"\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        640,
+        400
+      ],
+      "id": "49089077-348f-4595-894f-e3db12e39ec6",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        912,
+        832
+      ],
+      "id": "8cb2d512-d5f1-4501-9023-732711a474ea",
+      "name": "Embeddings OpenAI",
+      "credentials": {
+        "openAiApi": {
+          "id": "uq6HMc7Tf2H0P7Tv",
+          "name": "OpenAI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chunkOverlap": 200,
+        "options": {}
+      },
+      "id": "d9ad9a12-d546-47c0-8b87-68f8b99def0d",
+      "name": "Text Splitter",
+      "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        784,
+        1440
+      ]
+    },
+    {
+      "parameters": {
+        "dataType": "binary",
+        "textSplittingMode": "custom",
+        "options": {
+          "splitPages": true
+        }
+      },
+      "id": "2382279e-f793-4c58-a4cb-c51ac9583baa",
+      "name": "Load Documents",
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        704,
+        1232
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "tableName": {
+          "__rl": true,
+          "value": "documents",
+          "mode": "list",
+          "cachedResultName": "documents"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.3,
+      "position": [
+        720,
+        1008
+      ],
+      "id": "b2135048-2b6c-4a64-adb6-cd080d92b5be",
+      "name": "Supabase Vector",
+      "credentials": {
+        "supabaseApi": {
+          "id": "38Ij6KRt3JItx3fo",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "formTitle": "Input Knowladge Base as PDF",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Masukan file sebagai knowladge Base",
+              "fieldType": "file"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.3,
+      "position": [
+        352,
+        1216
+      ],
+      "id": "03a8425e-f26e-4c39-81f0-b8576993e1b6",
+      "name": "Input Knowladge Base (PDF)",
+      "webhookId": "95129948-51d8-4cfe-83c9-039871883198"
+    },
+    {
+      "parameters": {
+        "public": true,
+        "mode": "webhook",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        608
+      ],
+      "id": "f6742ea3-7342-4c3f-a9d7-5f006e3f80ef",
+      "name": "When chat message received",
+      "webhookId": "7bb1cbdb-a22d-4bff-a061-1d8e38c19ff7"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook Feedback": {
+      "main": [
+        [
+          {
+            "node": "Save Feedback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook Email Request": {
+      "main": [
+        [
+          {
+            "node": "Send Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Excel/CSV1": {
+      "main": [
+        [
+          {
+            "node": "Convert To Text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert To Text": {
+      "main": [
+        [
+          {
+            "node": "Convert To Binary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Input Knowladge Base (Excel/CSV)": {
+      "main": [
+        [
+          {
+            "node": "Extract Excel/CSV1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert To Binary": {
+      "main": [
+        [
+          {
+            "node": "Supabase Vector2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Send AI Response",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Prepare Contact Info",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Escalation Needed": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Supabase Vector Store": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Postgres Chat Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Check Escalation Needed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Supabase Vector2",
+            "type": "ai_embedding",
+            "index": 0
+          },
+          {
+            "node": "Supabase Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          },
+          {
+            "node": "Supabase Vector",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Text Splitter": {
+      "ai_textSplitter": [
+        [
+          {
+            "node": "Load Documents",
+            "type": "ai_textSplitter",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Documents": {
+      "ai_document": [
+        [
+          {
+            "node": "Supabase Vector2",
+            "type": "ai_document",
+            "index": 0
+          },
+          {
+            "node": "Supabase Vector",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Input Knowladge Base (PDF)": {
+      "main": [
+        [
+          {
+            "node": "Supabase Vector",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "1151cdbb-19bc-405c-879d-4e77ef34e0fc",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "0270b919f84bf676925e808618b39a0a7f28831941c12a101d2ab8b881d21bc8"
+  },
+  "id": "K3ASSQbT0ecmL1cj",
+  "tags": []
+}
